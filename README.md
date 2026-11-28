@@ -30,7 +30,7 @@ La información clínica puede ser abundante para enfermedades comunes y limitad
 
 ## 3. Arquitectura propuesta
 
-El diagrama general se encuentra en [`diagrams/pipeline-mlops.png`](diagrams/pipeline-mlops.png).
+El diagrama general se encuentra en [`diagramas/pipeline-mlops.png`](diagramas/pipeline-mlops.png).
 
 ### 3.1 Ingesta, almacenamiento y preparación de datos
 
